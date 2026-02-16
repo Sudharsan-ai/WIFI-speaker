@@ -675,3 +675,7 @@ update_gui()
 root.mainloop()
 
 ```
+### v3 output
+
+<img width="1140" height="823" alt="image" src="https://github.com/user-attachments/assets/a414592e-1157-479e-9c07-0acbbd1dcdd9" />
+
